@@ -1,0 +1,10 @@
+{
+  "name": "Starfield",
+  "description": "A starfield behind your windows on every workspace and monitor. Fly forward through deep space, sweep sideways, or steer the vanishing point with the pointer.\n\nRequires an OpenGL-capable compositor.",
+  "uuid": "starfield@cwittenberg",
+  "url": "https://github.com/cwittenberg/starfield",
+  "donations": {"kofi": "cwittenberg"},
+  "gettext-domain": "starfield@cwittenberg",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.starfield"
+}

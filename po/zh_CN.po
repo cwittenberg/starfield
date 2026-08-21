@@ -1,0 +1,328 @@
+# Chinese translations for Matrix Code Rain package.
+# Copyright (C) 2026 Christian Wittenberg
+# This file is distributed under the same license as the Matrix Code Rain package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Matrix Code Rain 20\n"
+"Report-Msgid-Bugs-To: https://github.com/cwittenberg/starfield/issues\n"
+"POT-Creation-Date: 2026-08-19 18:02+0200\n"
+"PO-Revision-Date: 2026-08-15 02:17+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: metadata.json:3
+msgid ""
+"A cinematic starship starfield behind your windows on every workspace and "
+"monitor. Fly forward through deep space, sweep sideways, or steer the "
+"vanishing point with the pointer.\n"
+"\n"
+"Requires an OpenGL-capable compositor."
+msgstr ""
+"在每个工作区和显示器的窗口后方显示电影感十足的飞船星空。向前飞越深空、横向掠"
+"过，或用指针操纵透视消失点。\n"
+"\n"
+"需要支持 OpenGL 的合成器。"
+
+#: prefs/aboutPage.js:23
+msgid "About"
+msgstr "关于"
+
+#: prefs/aboutPage.js:27
+msgid "Starfield Flight"
+msgstr "星空飞行"
+
+#: prefs/aboutPage.js:28
+msgid ""
+"A cinematic, perspective-correct starship starfield for the GNOME desktop."
+msgstr "适用于 GNOME 桌面的电影感透视飞船星空。"
+
+#: prefs/aboutPage.js:40
+msgid "Buy me a coffee"
+msgstr "请我喝杯咖啡"
+
+#: prefs/aboutPage.js:45
+msgid "Report a Bug"
+msgstr "报告问题"
+
+#: prefs/aboutPage.js:49
+msgid "Request a Feature"
+msgstr "请求新功能"
+
+#: prefs/aboutPage.js:54
+msgid "Developer"
+msgstr "开发者"
+
+#: prefs/aboutPage.js:57
+msgid "Local / EGO (Auto-injected)"
+msgstr "本地 / EGO（自动注入）"
+
+#: prefs/aboutPage.js:61
+msgid "Version"
+msgstr "版本"
+
+#: prefs/aboutPage.js:65
+msgid "Graphics requirement"
+msgstr "图形要求"
+
+#: prefs/aboutPage.js:66
+msgid ""
+"Requires an OpenGL-capable compositor; CPU-only rendering is not supported."
+msgstr "需要支持 OpenGL 的合成器；不支持纯 CPU 渲染。"
+
+#: prefs/appearancePage.js:14
+msgid "Flight"
+msgstr "飞行"
+
+#: prefs/appearancePage.js:17
+msgid "Flight path"
+msgstr "飞行路径"
+
+#: prefs/appearancePage.js:18
+msgid "Choose how the starship moves through the field."
+msgstr "选择飞船穿越星空的方式。"
+
+#: prefs/appearancePage.js:25
+msgid "Forward — fly through stars"
+msgstr "向前 — 穿越群星"
+
+#: prefs/appearancePage.js:26
+msgid "Left to right"
+msgstr "从左向右"
+
+#: prefs/appearancePage.js:27
+msgid "Right to left"
+msgstr "从右向左"
+
+#: prefs/appearancePage.js:28
+msgid "Follow pointer — steer the ship"
+msgstr "跟随指针 — 驾驶飞船"
+
+#: prefs/appearancePage.js:31
+msgid "Flight mode"
+msgstr "飞行模式"
+
+#: prefs/appearancePage.js:32
+msgid ""
+"Pointer steering moves the perspective vanishing point without intercepting "
+"clicks."
+msgstr "指针操纵会移动透视消失点，但不会拦截点击。"
+
+#: prefs/appearancePage.js:36
+msgid "Flight speed"
+msgstr "飞行速度"
+
+#: prefs/appearancePage.js:37
+msgid "Control the apparent starship velocity."
+msgstr "控制飞船的视觉速度。"
+
+#: prefs/appearancePage.js:22
+msgid "Warp"
+msgstr "曲速"
+
+#: prefs/appearancePage.js:45
+msgid "Stars"
+msgstr "星星"
+
+#: prefs/appearancePage.js:46
+msgid "Shape the depth, brightness, and motion of the field."
+msgstr "调整星空的深度、亮度和运动效果。"
+
+#: prefs/appearancePage.js:51
+msgid "Star density"
+msgstr "星体密度"
+
+#: prefs/appearancePage.js:52
+msgid "Increase or reduce the number of independently projected stars."
+msgstr "增加或减少独立投影的星星数量。"
+
+#: prefs/appearancePage.js:60
+msgid "Star size"
+msgstr "星体大小"
+
+#: prefs/appearancePage.js:61
+msgid "Resize the anti-aliased star cores and subtle flares."
+msgstr "调整抗锯齿星核和细微光芒的大小。"
+
+#: prefs/appearancePage.js:64
+msgid "Star color"
+msgstr "星星颜色"
+
+#: prefs/appearancePage.js:65
+msgid "Tint every star while preserving its individual brightness and depth."
+msgstr "为每颗星着色，同时保留各自的亮度和深度。"
+
+#: prefs/appearancePage.js:66
+msgid "Choose star color"
+msgstr "选择星星颜色"
+
+#: prefs/appearancePage.js:68
+msgid "White"
+msgstr "白色"
+
+#: prefs/appearancePage.js:69
+msgid "Violet"
+msgstr "紫色"
+
+#: prefs/appearancePage.js:70
+msgid "Teal"
+msgstr "蓝绿色"
+
+#: prefs/appearancePage.js:69
+msgid "Motion streaks"
+msgstr "运动拖尾"
+
+#: prefs/appearancePage.js:70
+msgid "Lengthen the tapered trails produced by fast nearby stars."
+msgstr "延长高速近距离星星产生的渐细拖尾。"
+
+#: prefs/appearancePage.js:80
+msgid "Natural twinkle"
+msgstr "自然闪烁"
+
+#: prefs/appearancePage.js:81
+msgid "Add restrained brightness variation, strongest on distant stars."
+msgstr "添加克制的亮度变化，远处星星的效果最强。"
+
+#: prefs/appearancePage.js:87
+msgid "Space haze"
+msgstr "太空薄雾"
+
+#: prefs/appearancePage.js:88
+msgid "Add a subtle blue-violet depth haze behind the stars."
+msgstr "在星星后方添加淡淡的蓝紫色深度薄雾。"
+
+#: prefs/appearancePage.js:92
+msgid "Transparency"
+msgstr "透明度"
+
+#: prefs/appearancePage.js:93
+msgid "Lower this for a subtle effect over the wallpaper."
+msgstr "降低此值可在壁纸上获得更细腻的效果。"
+
+#: prefs/appearancePage.js:101
+msgid "Background darkness"
+msgstr "背景暗度"
+
+#: prefs/appearancePage.js:102
+msgid "Control the deep-space shading without dimming star detail."
+msgstr "控制深空阴影，同时保留星星细节。"
+
+#: prefs/appearancePage.js:110
+msgid "Performance"
+msgstr "性能"
+
+#: prefs/appearancePage.js:111
+msgid "Balanced defaults reduce fill-rate cost while retaining smooth edges."
+msgstr "均衡默认值可降低填充率开销，同时保留平滑边缘。"
+
+#: prefs/appearancePage.js:116
+msgid "Render quality"
+msgstr "渲染质量"
+
+#: prefs/appearancePage.js:117
+msgid "Higher internal resolution produces finer stars and uses more GPU time."
+msgstr "较高的内部分辨率会呈现更精细的星星，但会占用更多 GPU 时间。"
+
+#: prefs/appearancePage.js:125
+msgid "Frame rate"
+msgstr "帧率"
+
+#: prefs/appearancePage.js:126
+msgid "Limit animation updates to reduce compositor work."
+msgstr "限制动画更新次数以减少合成器工作量。"
+
+#: prefs/appearancePage.js:130
+msgid " fps"
+msgstr " fps"
+
+#: shell/errorNotification.js:13
+msgid "Starfield could not start"
+msgstr "星空无法启动"
+
+#: shell/errorNotification.js:14
+msgid ""
+"GNOME could not create the required OpenGL effect. Your graphics driver or "
+"compositor may not provide the required shader support."
+msgstr ""
+"GNOME 无法创建所需的 OpenGL 效果。图形驱动程序或合成器可能不支持所需的着色器"
+"功能。"
+
+#~ msgid "Appearance"
+#~ msgstr "外观"
+
+#~ msgid "Code Rain"
+#~ msgstr "代码雨"
+
+#~ msgid "Tune the rain for your display setup."
+#~ msgstr "调整代码雨以适合您的显示设置。"
+
+#~ msgid "Phosphor glow"
+#~ msgstr "磷光辉光"
+
+#~ msgid "Add a single-pass halo."
+#~ msgstr "添加单次渲染光晕。"
+
+#~ msgid "Soft anti-aliasing"
+#~ msgstr "柔和抗锯齿"
+
+#~ msgid "Blend adjacent glyph samples for a softer cinematic bloom."
+#~ msgstr "混合相邻字形采样，营造更柔和的电影感辉光。"
+
+#~ msgid "Font size"
+#~ msgstr "字体大小"
+
+#~ msgid "Larger glyphs use fewer columns and fewer compositor resources."
+#~ msgstr "较大的字形会减少列数并降低合成器资源占用。"
+
+#~ msgid "Glyph scale"
+#~ msgstr "字形缩放"
+
+#~ msgid "Set the actual percentage of each grid cell filled by its symbol."
+#~ msgstr "设置符号实际填充每个网格单元的百分比。"
+
+#~ msgid "Rain speed"
+#~ msgstr "下落速度"
+
+#~ msgid "Control how quickly streams fall and glyphs change."
+#~ msgstr "控制代码流下落和字形变化的速度。"
+
+#~ msgid "Stream density"
+#~ msgstr "代码流密度"
+
+#~ msgid "Increase or reduce the number of independent code streams."
+#~ msgstr "增加或减少独立代码流的数量。"
+
+#~ msgid "Lower this for a subtle effect over the desktop."
+#~ msgstr "降低此值可在桌面上获得更细腻的效果。"
+
+#~ msgid "Matrix Code Rain"
+#~ msgstr "Matrix 代码雨"
+
+#~ msgid ""
+#~ "Matrix animated green code rain behind your windows on every workspace "
+#~ "and monitor.\n"
+#~ "\n"
+#~ "Requires a GPU to run."
+#~ msgstr ""
+#~ "在每个工作区和显示器的窗口后方显示 Matrix 风格的绿色动态代码雨。\n"
+#~ "\n"
+#~ "需要 GPU 才能运行。"
+
+#~ msgid "Matrix-style animated code rain for the GNOME desktop."
+#~ msgstr "GNOME 桌面的 Matrix 风格动态代码雨。"
+
+#~ msgid "Matrix Code could not start"
+#~ msgstr "Matrix 代码无法启动"
+
+#~ msgid ""
+#~ "GNOME could not create the required OpenGL effect. This is likely because "
+#~ "your system has no GPU or lacks the required OpenGL support."
+#~ msgstr ""
+#~ "GNOME 无法创建所需的 OpenGL 效果。可能是系统没有 GPU 或缺少所需的 OpenGL "
+#~ "支持。"

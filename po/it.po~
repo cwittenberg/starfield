@@ -1,0 +1,299 @@
+# Italian translations for Matrix Code Rain package.
+# Copyright (C) 2026 Christian Wittenberg
+# This file is distributed under the same license as the Matrix Code Rain package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Matrix Code Rain 20\n"
+"Report-Msgid-Bugs-To: https://github.com/cwittenberg/starfield/issues\n"
+"POT-Creation-Date: 2026-08-19 18:02+0200\n"
+"PO-Revision-Date: 2026-08-15 02:17+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: metadata.json:3
+msgid ""
+"A cinematic starship starfield behind your windows on every workspace and "
+"monitor. Fly forward through deep space, sweep sideways, or steer the "
+"vanishing point with the pointer.\n"
+"\n"
+"Requires an OpenGL-capable compositor."
+msgstr "Un campo stellare cinematografico da astronave dietro le finestre in ogni spazio di lavoro e monitor. Vola in avanti nello spazio profondo, attraversalo lateralmente o guida il punto di fuga con il puntatore.\n\nRichiede un compositore compatibile con OpenGL."
+
+#: prefs/aboutPage.js:23
+msgid "About"
+msgstr "Informazioni"
+
+#: prefs/aboutPage.js:27
+msgid "Starfield Flight"
+msgstr "Volo stellare"
+
+#: prefs/aboutPage.js:28
+msgid ""
+"A cinematic, perspective-correct starship starfield for the GNOME desktop."
+msgstr "Un campo stellare cinematografico e prospetticamente corretto per il desktop GNOME."
+
+#: prefs/aboutPage.js:40
+msgid "Buy me a coffee"
+msgstr "Offrimi un caffè"
+
+#: prefs/aboutPage.js:45
+msgid "Report a Bug"
+msgstr "Segnala un problema"
+
+#: prefs/aboutPage.js:49
+msgid "Request a Feature"
+msgstr "Richiedi una funzionalità"
+
+#: prefs/aboutPage.js:54
+msgid "Developer"
+msgstr "Sviluppatore"
+
+#: prefs/aboutPage.js:57
+msgid "Local / EGO (Auto-injected)"
+msgstr "Locale / EGO (inserita automaticamente)"
+
+#: prefs/aboutPage.js:61
+msgid "Version"
+msgstr "Versione"
+
+#: prefs/aboutPage.js:65
+msgid "Graphics requirement"
+msgstr "Requisiti grafici"
+
+#: prefs/aboutPage.js:66
+msgid ""
+"Requires an OpenGL-capable compositor; CPU-only rendering is not supported."
+msgstr "Richiede un compositore compatibile con OpenGL; il rendering solo tramite CPU non è supportato."
+
+#: prefs/appearancePage.js:14
+msgid "Flight"
+msgstr "Volo"
+
+#: prefs/appearancePage.js:17
+msgid "Flight path"
+msgstr "Traiettoria di volo"
+
+#: prefs/appearancePage.js:18
+msgid "Choose how the starship moves through the field."
+msgstr "Scegli come l’astronave si muove nel campo stellare."
+
+#: prefs/appearancePage.js:25
+msgid "Forward — fly through stars"
+msgstr "In avanti — vola tra le stelle"
+
+#: prefs/appearancePage.js:26
+msgid "Left to right"
+msgstr "Da sinistra a destra"
+
+#: prefs/appearancePage.js:27
+msgid "Right to left"
+msgstr "Da destra a sinistra"
+
+#: prefs/appearancePage.js:28
+msgid "Follow pointer — steer the ship"
+msgstr "Segui il puntatore — pilota l’astronave"
+
+#: prefs/appearancePage.js:31
+msgid "Flight mode"
+msgstr "Modalità di volo"
+
+#: prefs/appearancePage.js:32
+msgid ""
+"Pointer steering moves the perspective vanishing point without intercepting "
+"clicks."
+msgstr "La guida tramite puntatore sposta il punto di fuga prospettico senza intercettare i clic."
+
+#: prefs/appearancePage.js:36
+msgid "Flight speed"
+msgstr "Velocità di volo"
+
+#: prefs/appearancePage.js:37
+msgid "Control the apparent starship velocity."
+msgstr "Controlla la velocità apparente dell’astronave."
+
+#: prefs/appearancePage.js:45
+msgid "Stars"
+msgstr "Stelle"
+
+#: prefs/appearancePage.js:46
+msgid "Shape the depth, brightness, and motion of the field."
+msgstr "Modella profondità, luminosità e movimento del campo."
+
+#: prefs/appearancePage.js:51
+msgid "Star density"
+msgstr "Densità stellare"
+
+#: prefs/appearancePage.js:52
+msgid "Increase or reduce the number of independently projected stars."
+msgstr "Aumenta o riduce il numero di stelle proiettate indipendentemente."
+
+#: prefs/appearancePage.js:60
+msgid "Star size"
+msgstr "Dimensione delle stelle"
+
+#: prefs/appearancePage.js:61
+msgid "Resize the anti-aliased star cores and subtle flares."
+msgstr "Ridimensiona i nuclei antialias e i bagliori delicati delle stelle."
+
+#: prefs/appearancePage.js:69
+msgid "Motion streaks"
+msgstr "Scie di movimento"
+
+#: prefs/appearancePage.js:70
+msgid "Lengthen the tapered trails produced by fast nearby stars."
+msgstr "Allunga le scie affusolate prodotte dalle stelle vicine e veloci."
+
+#: prefs/appearancePage.js:80
+msgid "Natural twinkle"
+msgstr "Scintillio naturale"
+
+#: prefs/appearancePage.js:81
+msgid "Add restrained brightness variation, strongest on distant stars."
+msgstr "Aggiunge una moderata variazione di luminosità, più intensa sulle stelle lontane."
+
+#: prefs/appearancePage.js:87
+msgid "Space haze"
+msgstr "Foschia spaziale"
+
+#: prefs/appearancePage.js:88
+msgid "Add a subtle blue-violet depth haze behind the stars."
+msgstr "Aggiunge una leggera foschia blu-viola dietro le stelle."
+
+#: prefs/appearancePage.js:92
+msgid "Transparency"
+msgstr "Trasparenza"
+
+#: prefs/appearancePage.js:93
+msgid "Lower this for a subtle effect over the wallpaper."
+msgstr "Riduci questo valore per un effetto discreto sullo sfondo."
+
+#: prefs/appearancePage.js:101
+msgid "Background darkness"
+msgstr "Oscurità dello sfondo"
+
+#: prefs/appearancePage.js:102
+msgid "Control the deep-space shading without dimming star detail."
+msgstr "Controlla l’ombreggiatura dello spazio profondo senza attenuare i dettagli stellari."
+
+#: prefs/appearancePage.js:110
+msgid "Performance"
+msgstr "Prestazioni"
+
+#: prefs/appearancePage.js:111
+msgid "Balanced defaults reduce fill-rate cost while retaining smooth edges."
+msgstr "I valori bilanciati riducono il costo di riempimento mantenendo bordi uniformi."
+
+#: prefs/appearancePage.js:116
+msgid "Render quality"
+msgstr "Qualità di rendering"
+
+#: prefs/appearancePage.js:117
+msgid "Higher internal resolution produces finer stars and uses more GPU time."
+msgstr "Una risoluzione interna maggiore produce stelle più definite e usa più tempo GPU."
+
+#: prefs/appearancePage.js:125
+msgid "Frame rate"
+msgstr "Frequenza dei fotogrammi"
+
+#: prefs/appearancePage.js:126
+msgid "Limit animation updates to reduce compositor work."
+msgstr "Limita gli aggiornamenti dell’animazione per ridurre il lavoro del compositore."
+
+#: prefs/appearancePage.js:130
+msgid " fps"
+msgstr " fps"
+
+#: shell/errorNotification.js:13
+msgid "Starfield could not start"
+msgstr "Impossibile avviare il campo stellare"
+
+#: shell/errorNotification.js:14
+msgid ""
+"GNOME could not create the required OpenGL effect. Your graphics driver or "
+"compositor may not provide the required shader support."
+msgstr "GNOME non ha potuto creare l’effetto OpenGL richiesto. Il driver grafico o il compositore potrebbe non fornire il supporto shader necessario."
+
+#~ msgid "Appearance"
+#~ msgstr "Aspetto"
+
+#~ msgid "Code Rain"
+#~ msgstr "Pioggia di codice"
+
+#~ msgid "Tune the rain for your display setup."
+#~ msgstr "Adatta la pioggia alla configurazione degli schermi."
+
+#~ msgid "Phosphor glow"
+#~ msgstr "Bagliore al fosforo"
+
+#~ msgid "Add a single-pass halo."
+#~ msgstr "Aggiunge un alone in un singolo passaggio."
+
+#~ msgid "Soft anti-aliasing"
+#~ msgstr "Anti-aliasing morbido"
+
+#~ msgid "Blend adjacent glyph samples for a softer cinematic bloom."
+#~ msgstr ""
+#~ "Fonde i campioni dei glifi adiacenti per un bagliore cinematografico più "
+#~ "morbido."
+
+#~ msgid "Font size"
+#~ msgstr "Dimensione del carattere"
+
+#~ msgid "Larger glyphs use fewer columns and fewer compositor resources."
+#~ msgstr "Glifi più grandi usano meno colonne e meno risorse del compositore."
+
+#~ msgid "Glyph scale"
+#~ msgstr "Scala dei glifi"
+
+#~ msgid "Set the actual percentage of each grid cell filled by its symbol."
+#~ msgstr ""
+#~ "Imposta la percentuale effettiva di ogni cella occupata dal simbolo."
+
+#~ msgid "Rain speed"
+#~ msgstr "Velocità della pioggia"
+
+#~ msgid "Control how quickly streams fall and glyphs change."
+#~ msgstr "Controlla la velocità di caduta dei flussi e di modifica dei glifi."
+
+#~ msgid "Stream density"
+#~ msgstr "Densità dei flussi"
+
+#~ msgid "Increase or reduce the number of independent code streams."
+#~ msgstr "Aumenta o riduce il numero di flussi di codice indipendenti."
+
+#~ msgid "Lower this for a subtle effect over the desktop."
+#~ msgstr "Riduci questo valore per un effetto discreto sul desktop."
+
+#~ msgid "Matrix Code Rain"
+#~ msgstr "Pioggia di codice Matrix"
+
+#~ msgid ""
+#~ "Matrix animated green code rain behind your windows on every workspace "
+#~ "and monitor.\n"
+#~ "\n"
+#~ "Requires a GPU to run."
+#~ msgstr ""
+#~ "Pioggia animata di codice verde Matrix dietro le finestre, in ogni spazio "
+#~ "di lavoro e monitor.\n"
+#~ "\n"
+#~ "Richiede una GPU."
+
+#~ msgid "Matrix-style animated code rain for the GNOME desktop."
+#~ msgstr "Pioggia di codice animata in stile Matrix per il desktop GNOME."
+
+#~ msgid "Matrix Code could not start"
+#~ msgstr "Impossibile avviare il codice Matrix"
+
+#~ msgid ""
+#~ "GNOME could not create the required OpenGL effect. This is likely because "
+#~ "your system has no GPU or lacks the required OpenGL support."
+#~ msgstr ""
+#~ "GNOME non ha potuto creare l’effetto OpenGL richiesto. Probabilmente il "
+#~ "sistema non dispone di una GPU o del supporto OpenGL necessario."

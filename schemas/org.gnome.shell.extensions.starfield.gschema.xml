@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.starfield" path="/org/gnome/shell/extensions/starfield/">
+    <key name="flight-mode" type="s">
+      <default>'forward'</default>
+      <choices>
+        <choice value="forward"/>
+        <choice value="left-to-right"/>
+        <choice value="right-to-left"/>
+        <choice value="pointer"/>
+      </choices>
+      <summary>Starfield flight direction</summary>
+      <description>Choose perspective flight, a horizontal flyby, or pointer-guided flight.</description>
+    </key>
+    <key name="flight-speed" type="d">
+      <default>100.0</default>
+      <range min="10.0" max="300.0"/>
+      <summary>Flight speed</summary>
+      <description>The apparent starship velocity as a percentage of normal speed.</description>
+    </key>
+    <key name="star-density" type="d">
+      <default>100.0</default>
+      <range min="25.0" max="200.0"/>
+      <summary>Star density</summary>
+      <description>The number of visible stars as a percentage of normal density.</description>
+    </key>
+    <key name="star-size" type="d">
+      <default>100.0</default>
+      <range min="50.0" max="200.0"/>
+      <summary>Star size</summary>
+      <description>The apparent size of star cores and flares.</description>
+    </key>
+    <key name="star-color" type="s">
+      <default>'#ffffff'</default>
+      <summary>Star color</summary>
+      <description>The RGB color used to tint every star.</description>
+    </key>
+    <key name="streak-length" type="d">
+      <default>70.0</default>
+      <range min="0.0" max="150.0"/>
+      <summary>Streak length</summary>
+      <description>The amount of cinematic motion trailing behind nearby stars.</description>
+    </key>
+    <key name="effect-opacity" type="d">
+      <default>90.0</default>
+      <range min="10.0" max="100.0"/>
+      <summary>Effect opacity</summary>
+      <description>The opacity of the complete starfield effect.</description>
+    </key>
+    <key name="background-darkness" type="d">
+      <default>38.0</default>
+      <range min="0.0" max="100.0"/>
+      <summary>Background darkness</summary>
+      <description>The amount of deep-space shading placed over the wallpaper.</description>
+    </key>
+    <key name="twinkle-enabled" type="b">
+      <default>true</default>
+      <summary>Enable star twinkle</summary>
+      <description>Add restrained brightness variation without moving stars.</description>
+    </key>
+    <key name="nebula-enabled" type="b">
+      <default>true</default>
+      <summary>Enable space haze</summary>
+      <description>Add a subtle blue-violet depth haze behind the stars.</description>
+    </key>
+    <key name="render-scale" type="d">
+      <default>60.0</default>
+      <range min="50.0" max="100.0"/>
+      <summary>Render resolution</summary>
+      <description>The internal rendering resolution as a percentage of monitor resolution.</description>
+    </key>
+    <key name="frame-rate" type="d">
+      <default>24.0</default>
+      <range min="15.0" max="60.0"/>
+      <summary>Animation frame rate</summary>
+      <description>The maximum number of starfield updates per second.</description>
+    </key>
+  </schema>
+</schemalist>

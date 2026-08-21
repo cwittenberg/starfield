@@ -1,0 +1,247 @@
+# Translation template for Starfield Flight.
+# Copyright (C) 2026 Christian Wittenberg
+# This file is distributed under the same license as the Starfield Flight package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Starfield Flight\n"
+"Report-Msgid-Bugs-To: https://github.com/cwittenberg/starfield/issues\n"
+"POT-Creation-Date: 2026-08-19 18:02+0200\n"
+"PO-Revision-Date: 2026-08-19 18:02+0200\n"
+"Last-Translator: Christian Wittenberg\n"
+"Language-Team: none\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: metadata.json:3
+msgid ""
+"A cinematic starship starfield behind your windows on every workspace and "
+"monitor. Fly forward through deep space, sweep sideways, or steer the "
+"vanishing point with the pointer.\n"
+"\n"
+"Requires an OpenGL-capable compositor."
+msgstr ""
+
+#: prefs/aboutPage.js:23
+msgid "About"
+msgstr ""
+
+#: prefs/aboutPage.js:27
+msgid "Starfield Flight"
+msgstr ""
+
+#: prefs/aboutPage.js:28
+msgid ""
+"A cinematic, perspective-correct starship starfield for the GNOME desktop."
+msgstr ""
+
+#: prefs/aboutPage.js:40
+msgid "Buy me a coffee"
+msgstr ""
+
+#: prefs/aboutPage.js:45
+msgid "Report a Bug"
+msgstr ""
+
+#: prefs/aboutPage.js:49
+msgid "Request a Feature"
+msgstr ""
+
+#: prefs/aboutPage.js:54
+msgid "Developer"
+msgstr ""
+
+#: prefs/aboutPage.js:57
+msgid "Local / EGO (Auto-injected)"
+msgstr ""
+
+#: prefs/aboutPage.js:61
+msgid "Version"
+msgstr ""
+
+#: prefs/aboutPage.js:65
+msgid "Graphics requirement"
+msgstr ""
+
+#: prefs/aboutPage.js:66
+msgid ""
+"Requires an OpenGL-capable compositor; CPU-only rendering is not supported."
+msgstr ""
+
+#: prefs/appearancePage.js:14
+msgid "Flight"
+msgstr ""
+
+#: prefs/appearancePage.js:17
+msgid "Flight path"
+msgstr ""
+
+#: prefs/appearancePage.js:18
+msgid "Choose how the starship moves through the field."
+msgstr ""
+
+#: prefs/appearancePage.js:25
+msgid "Forward — fly through stars"
+msgstr ""
+
+#: prefs/appearancePage.js:26
+msgid "Left to right"
+msgstr ""
+
+#: prefs/appearancePage.js:27
+msgid "Right to left"
+msgstr ""
+
+#: prefs/appearancePage.js:28
+msgid "Follow pointer — steer the ship"
+msgstr ""
+
+#: prefs/appearancePage.js:31
+msgid "Flight mode"
+msgstr ""
+
+#: prefs/appearancePage.js:32
+msgid ""
+"Pointer steering moves the perspective vanishing point without intercepting "
+"clicks."
+msgstr ""
+
+#: prefs/appearancePage.js:36
+msgid "Flight speed"
+msgstr ""
+
+#: prefs/appearancePage.js:37
+msgid "Control the apparent starship velocity."
+msgstr ""
+
+#: prefs/appearancePage.js:22
+msgid "Warp"
+msgstr ""
+
+#: prefs/appearancePage.js:45
+msgid "Stars"
+msgstr ""
+
+#: prefs/appearancePage.js:46
+msgid "Shape the depth, brightness, and motion of the field."
+msgstr ""
+
+#: prefs/appearancePage.js:51
+msgid "Star density"
+msgstr ""
+
+#: prefs/appearancePage.js:52
+msgid "Increase or reduce the number of independently projected stars."
+msgstr ""
+
+#: prefs/appearancePage.js:60
+msgid "Star size"
+msgstr ""
+
+#: prefs/appearancePage.js:61
+msgid "Resize the anti-aliased star cores and subtle flares."
+msgstr ""
+
+#: prefs/appearancePage.js:64
+msgid "Star color"
+msgstr ""
+
+#: prefs/appearancePage.js:65
+msgid "Tint every star while preserving its individual brightness and depth."
+msgstr ""
+
+#: prefs/appearancePage.js:66
+msgid "Choose star color"
+msgstr ""
+
+#: prefs/appearancePage.js:68
+msgid "White"
+msgstr ""
+
+#: prefs/appearancePage.js:69
+msgid "Violet"
+msgstr ""
+
+#: prefs/appearancePage.js:70
+msgid "Teal"
+msgstr ""
+
+#: prefs/appearancePage.js:69
+msgid "Motion streaks"
+msgstr ""
+
+#: prefs/appearancePage.js:70
+msgid "Lengthen the tapered trails produced by fast nearby stars."
+msgstr ""
+
+#: prefs/appearancePage.js:80
+msgid "Natural twinkle"
+msgstr ""
+
+#: prefs/appearancePage.js:81
+msgid "Add restrained brightness variation, strongest on distant stars."
+msgstr ""
+
+#: prefs/appearancePage.js:87
+msgid "Space haze"
+msgstr ""
+
+#: prefs/appearancePage.js:88
+msgid "Add a subtle blue-violet depth haze behind the stars."
+msgstr ""
+
+#: prefs/appearancePage.js:92
+msgid "Transparency"
+msgstr ""
+
+#: prefs/appearancePage.js:93
+msgid "Lower this for a subtle effect over the wallpaper."
+msgstr ""
+
+#: prefs/appearancePage.js:101
+msgid "Background darkness"
+msgstr ""
+
+#: prefs/appearancePage.js:102
+msgid "Control the deep-space shading without dimming star detail."
+msgstr ""
+
+#: prefs/appearancePage.js:110
+msgid "Performance"
+msgstr ""
+
+#: prefs/appearancePage.js:111
+msgid "Balanced defaults reduce fill-rate cost while retaining smooth edges."
+msgstr ""
+
+#: prefs/appearancePage.js:116
+msgid "Render quality"
+msgstr ""
+
+#: prefs/appearancePage.js:117
+msgid "Higher internal resolution produces finer stars and uses more GPU time."
+msgstr ""
+
+#: prefs/appearancePage.js:125
+msgid "Frame rate"
+msgstr ""
+
+#: prefs/appearancePage.js:126
+msgid "Limit animation updates to reduce compositor work."
+msgstr ""
+
+#: prefs/appearancePage.js:130
+msgid " fps"
+msgstr ""
+
+#: shell/errorNotification.js:13
+msgid "Starfield could not start"
+msgstr ""
+
+#: shell/errorNotification.js:14
+msgid ""
+"GNOME could not create the required OpenGL effect. Your graphics driver or "
+"compositor may not provide the required shader support."
+msgstr ""

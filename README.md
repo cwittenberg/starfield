@@ -1,6 +1,6 @@
-# Starfield Flight
+# Starfield Flight Gnome Extension
 
-Starfield Flight turns every GNOME desktop, workspace, and monitor into a
+Starfield turns every GNOME desktop, workspace, and monitor into a
 cinematic starship view. It renders perspective-correct depth layers with
 colored stellar cores, soft flares, tapered motion trails, distant twinkle,
 and a restrained blue-violet space haze.

@@ -5,6 +5,14 @@ cinematic starship view. It renders perspective-correct depth layers with
 colored stellar cores, soft flares, tapered motion trails, distant twinkle,
 and a restrained blue-violet space haze.
 
+
+
+
+https://github.com/user-attachments/assets/1f32546d-3f0b-46bc-ab83-500ffe9d97d1
+
+
+
+
 No film assets are bundled. The effect is generated procedurally in a compact
 GPU shader.
 
